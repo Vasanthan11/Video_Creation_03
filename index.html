@@ -3,19 +3,21 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>NOW — Reels & Video Production Studio</title>
+<title>VISION GLOBAL — Reels & Video Production Studio</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,800;0,900;1,700&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <style>
   :root {
-    --orange: #E25A00;
+    --orange: #02A384;
+    /* --orange: #E25A00; */
     --slate: #575B7D;
     --teal: #025466;
     --white: #ffffff;
     --off-white: #f7f6f4;
     --light-grey: #f0eeeb;
     --dark: #0d0d0d;
-    --orange-light: #ff7a2e;
+    --orange-light: #005751;
+    /* --orange-light: #ff7a2e; */
     --teal-light: #037a94;
   }
   *, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
@@ -114,7 +116,7 @@
 
   /* MARQUEE */
   .marquee-section { background:var(--dark); padding:20px 0; overflow:hidden; }
-  .marquee-track { display:flex; gap:60px; animation:marquee 22s linear infinite; white-space:nowrap; }
+  .marquee-track { display:flex; gap:60px; animation:marquee 22s linear infinite; white-space:VISION GLOBALrap; }
   @keyframes marquee { from{transform:translateX(0);} to{transform:translateX(-50%);} }
   .marquee-item { font-family:'Outfit',sans-serif; font-size:.85rem; font-weight:600; color:rgba(255,255,255,.35); letter-spacing:.1em; text-transform:uppercase; display:flex; align-items:center; gap:20px; flex-shrink:0; }
   .marquee-item::after { content:'◆'; color:var(--orange); font-size:.5rem; }
@@ -194,7 +196,7 @@
   .tl-line::after { content:''; position:absolute; inset-y:0; left:0; background:var(--orange); border-radius:3px; animation:tl-fill 3s ease-in-out infinite alternate; }
   .tl-line:nth-child(3)::after { animation-delay:.5s; } .tl-line:nth-child(5)::after { animation-delay:1s; }
   @keyframes tl-fill { from{width:20%;} to{width:90%;} }
-  .tl-text { font-size:.72rem; color:rgba(255,255,255,.5); white-space:nowrap; }
+  .tl-text { font-size:.72rem; color:rgba(255,255,255,.5); white-space:VISION GLOBALrap; }
   .why-card-float { position:absolute; background:white; border-radius:14px; box-shadow:0 20px 60px rgba(0,0,0,.12); padding:20px 24px; animation:badge-float 4s ease-in-out infinite; }
   .wcf-1{bottom:-24px;right:-24px;animation-delay:0s;} .wcf-2{top:-16px;left:-16px;animation-delay:2s;}
   .wcf-title { font-family:'Playfair Display',serif; font-size:.9rem; font-weight:700; color:var(--dark); margin-bottom:4px; }
@@ -431,6 +433,10 @@
     body { cursor:auto; }
     a,button { cursor:pointer; }
   }
+  .nav-logo img{
+  height:40px;
+  width:auto;
+}
 </style>
 </head>
 <body>
@@ -453,7 +459,9 @@
 
 <!-- NAV -->
 <nav id="navbar">
-  <a href="#" class="nav-logo">N<span>O</span>W</a>
+   <a href="#" class="nav-logo">
+    <img src="./VG-1a.png" alt="NOW Logo">
+  </a>
   <ul class="nav-links">
     <li><a href="#services">Services</a></li>
     <li><a href="#process">How We Work</a></li>
@@ -567,7 +575,7 @@
   </div>
 </section>
 
-<!-- ══════════ WHY NOW ══════════ -->
+<!-- ══════════ WHY VISION GLOBAL ══════════ -->
 <section class="why">
   <div class="why-inner">
     <div class="why-visual reveal-left">
@@ -595,11 +603,11 @@
       <div class="why-card-float wcf-2"><div class="wcf-title">🏆 Top Rated</div><div class="wcf-sub">★★★★★ 4.9 / 5.0</div></div>
     </div>
     <div>
-      <div class="section-label reveal">Why Choose NOW</div>
+      <div class="section-label reveal">Why Choose VISION GLOBAL</div>
       <h2 class="section-title reveal delay-1">Built for Brands<br>Who Move Fast</h2>
       <p class="section-sub reveal delay-2">We're not your average editing house. We're a performance-first video studio that treats every reel like a growth asset for your business.</p>
       <div class="why-features">
-        <div class="why-feature reveal delay-1"><div class="wf-icon si-orange">🚀</div><div class="wf-body"><h4>Platform-Native Expertise</h4><p>We know Instagram's algorithm, YouTube's watch-time rules, and TikTok's viral mechanics. Every edit is built around the platform it's made for.</p></div></div>
+        <div class="why-feature reveal delay-1"><div class="wf-icon si-orange">🚀</div><div class="wf-body"><h4>Platform-Native Expertise</h4><p>We kVISION GLOBAL Instagram's algorithm, YouTube's watch-time rules, and TikTok's viral mechanics. Every edit is built around the platform it's made for.</p></div></div>
         <div class="why-feature reveal delay-2"><div class="wf-icon si-teal">🎯</div><div class="wf-body"><h4>Brand-Consistent Output</h4><p>Your aesthetic, your brand guidelines, your voice. We build and maintain a style guide so every reel looks unmistakably yours.</p></div></div>
         <div class="why-feature reveal delay-3"><div class="wf-icon si-slate">📦</div><div class="wf-body"><h4>Scalable Content Plans</h4><p>From one-off reels to monthly retainer packs — we scale based on your campaigns, budget, and content calendar.</p></div></div>
       </div>
@@ -657,14 +665,14 @@
   </div>
   <div class="plans-grid">
     <div class="plan-card reveal delay-1">
-      <div class="plan-name">Starter</div><div class="plan-price">₹9,999</div><div class="plan-cycle">per month</div>
+      <div class="plan-name">Starter</div><div class="plan-price">$9,999</div><div class="plan-cycle">per month</div>
       <div class="plan-divider"></div>
       <ul class="plan-features"><li>4 Instagram Reels / month</li><li>Script & concept assistance</li><li>2 revision rounds per reel</li><li>Music sync & captions</li><li>7-day delivery turnaround</li></ul>
       <a href="#contact" class="plan-btn plan-btn-outline">Get Started</a>
     </div>
     <div class="plan-card featured reveal delay-2">
       <div class="plan-badge">Most Popular</div>
-      <div class="plan-name">Growth</div><div class="plan-price">₹24,999</div><div class="plan-cycle">per month</div>
+      <div class="plan-name">Growth</div><div class="plan-price">$24,999</div><div class="plan-cycle">per month</div>
       <div class="plan-divider"></div>
       <ul class="plan-features"><li>12 Reels + 4 YouTube Videos</li><li>Full scripting & storyboarding</li><li>Motion graphics & VFX</li><li>Color grading included</li><li>48hr express delivery</li><li>Dedicated editor assigned</li></ul>
       <a href="#contact" class="plan-btn plan-btn-fill">Start Growing</a>
@@ -686,9 +694,9 @@
     <p class="section-sub reveal delay-2">We let results do the talking — but here's what the brands we've worked with have to say.</p>
   </div>
   <div class="testi-grid">
-    <div class="testi-card reveal delay-1"><div class="testi-stars">★★★★★</div><div class="testi-quote">"</div><p class="testi-text">NOW completely transformed our Instagram presence. Within 6 weeks our reel reach tripled and we started getting DMs from customers we'd never reached before.</p><div class="testi-author"><div class="testi-avatar ta-orange">A</div><div><div class="testi-name">Aanya Sharma</div><div class="testi-role">Founder, AuraCo Skincare</div></div></div></div>
-    <div class="testi-card reveal delay-2"><div class="testi-stars">★★★★★</div><div class="testi-quote">"</div><p class="testi-text">The team at NOW has an incredible eye for what works on YouTube. Our channel went from 5K to 80K subscribers in one year — all without posting more. Just better content.</p><div class="testi-author"><div class="testi-avatar ta-teal">R</div><div><div class="testi-name">Rahul Mehra</div><div class="testi-role">CEO, Mehra Fitness Co.</div></div></div></div>
-    <div class="testi-card reveal delay-3"><div class="testi-stars">★★★★★</div><div class="testi-quote">"</div><p class="testi-text">Fast, professional, and they genuinely understand brand language. Our product launch reels hit 2.4M views organically. NOW is the real deal.</p><div class="testi-author"><div class="testi-avatar ta-slate">P</div><div><div class="testi-name">Priya Nair</div><div class="testi-role">Marketing Head, LuxeGoods India</div></div></div></div>
+    <div class="testi-card reveal delay-1"><div class="testi-stars">★★★★★</div><div class="testi-quote">"</div><p class="testi-text">VISION GLOBAL completely transformed our Instagram presence. Within 6 weeks our reel reach tripled and we started getting DMs from customers we'd never reached before.</p><div class="testi-author"><div class="testi-avatar ta-orange">A</div><div><div class="testi-name">Mike</div><div class="testi-role">Founder, AuraCo Skincare</div></div></div></div>
+    <div class="testi-card reveal delay-2"><div class="testi-stars">★★★★★</div><div class="testi-quote">"</div><p class="testi-text">The team at VISION GLOBAL has an incredible eye for what works on YouTube. Our channel went from 5K to 80K subscribers in one year — all without posting more. Just better content.</p><div class="testi-author"><div class="testi-avatar ta-teal">R</div><div><div class="testi-name">Annie Chen</div><div class="testi-role">CEO, Mehra Fitness Co.</div></div></div></div>
+    <div class="testi-card reveal delay-3"><div class="testi-stars">★★★★★</div><div class="testi-quote">"</div><p class="testi-text">Fast, professional, and they genuinely understand brand language. Our product launch reels hit 2.4M views organically. VISION GLOBAL is the real deal.</p><div class="testi-author"><div class="testi-avatar ta-slate">P</div><div><div class="testi-name">Sarah Hass</div><div class="testi-role">Marketing Head, LuxeGoods India</div></div></div></div>
   </div>
 </section>
 
@@ -735,7 +743,7 @@
     <div class="faq-header">
       <div class="section-label reveal">FAQ</div>
       <h2 class="section-title reveal delay-1">Questions We<br>Get Asked Often</h2>
-      <p class="section-sub reveal delay-2">Everything you need to know before you start working with us.</p>
+      <p class="section-sub reveal delay-2">Everything you need to kVISION GLOBAL before you start working with us.</p>
     </div>
     <div class="faq-list reveal">
       <div class="faq-item"><div class="faq-q"><div class="faq-q-text">How fast can you deliver a finished reel?</div><div class="faq-icon">+</div></div><div class="faq-a"><div class="faq-a-inner">Our standard delivery is 5–7 business days per reel. On our Growth plan and above, you get access to 48-hour express delivery for time-sensitive campaigns. Same-day delivery is available on Enterprise plans.</div></div></div>
@@ -757,9 +765,9 @@
       <h2 class="section-title reveal delay-1" style="color:white;">Let's Talk<br><em style="color:var(--orange);">Content</em></h2>
       <p class="section-sub reveal delay-2" style="color:rgba(255,255,255,.5);">Tell us about your brand, your goals, and the content you need. We'll reply within 24 hours with a custom plan.</p>
       <div class="cf-contact-items reveal delay-3">
-        <div class="cf-contact-item"><div class="cf-c-icon">📧</div><div><div class="cf-c-text">Email us at</div><div class="cf-c-val">hello@nowstudio.in</div></div></div>
-        <div class="cf-contact-item"><div class="cf-c-icon">📞</div><div><div class="cf-c-text">Call or WhatsApp</div><div class="cf-c-val">+91 98765 43210</div></div></div>
-        <div class="cf-contact-item"><div class="cf-c-icon">📍</div><div><div class="cf-c-text">Studio based in</div><div class="cf-c-val">Mumbai, India</div></div></div>
+        <div class="cf-contact-item"><div class="cf-c-icon">📧</div><div><div class="cf-c-text">Email us at</div><div class="cf-c-val">info@visionglobalbpo.com</div></div></div>
+        <div class="cf-contact-item"><div class="cf-c-icon">📞</div><div><div class="cf-c-text">Call or WhatsApp</div><div class="cf-c-val">+1 (408)-878-6865</div></div></div>
+        <div class="cf-contact-item"><div class="cf-c-icon">📍</div><div><div class="cf-c-text">Studio based in</div><div class="cf-c-val">Coimbatore, India</div></div></div>
       </div>
     </div>
     <div class="cf-form reveal-right delay-2">
@@ -791,7 +799,9 @@
 <footer>
   <div class="footer-top">
     <div class="footer-brand">
-      <a href="#" class="nav-logo">N<span>O</span>W</a>
+       <a href="#" class="nav-logo" style="background-color: white; padding: 10px; border-radius: 10px;">
+    <img src="./VG-1a.png" alt="NOW Logo">
+  </a>
       <p>A reels-first video production studio helping brands build their identity through powerful short-form and long-form video content.</p>
       <div class="footer-socials">
         <a href="#" class="social-icon">in</a>
@@ -801,11 +811,11 @@
       </div>
     </div>
     <div class="footer-col"><h4>Services</h4><ul><li><a href="#">Instagram Reels</a></li><li><a href="#">YouTube Videos</a></li><li><a href="#">TikTok & Shorts</a></li><li><a href="#">Motion Graphics</a></li><li><a href="#">Ad Creatives</a></li></ul></div>
-    <div class="footer-col"><h4>Company</h4><ul><li><a href="#">About NOW</a></li><li><a href="#">Our Team</a></li><li><a href="#">Portfolio</a></li><li><a href="#">Careers</a></li><li><a href="#">Blog</a></li></ul></div>
-    <div class="footer-col"><h4>Contact</h4><ul><li><a href="#">hello@nowstudio.in</a></li><li><a href="#">+91 98765 43210</a></li><li><a href="#">Mumbai, India</a></li><li><a href="#">Book a Call</a></li></ul></div>
+    <div class="footer-col"><h4>Company</h4><ul><li><a href="#">About VISION GLOBAL</a></li><li><a href="#">Our Team</a></li><li><a href="#">Portfolio</a></li><li><a href="#">Careers</a></li><li><a href="#">Blog</a></li></ul></div>
+    <div class="footer-col"><h4>Contact</h4><ul><li><a href="#">info@visionglobalbpo.com</a></li><li><a href="#">+1 (408)-878-6865</a></li><li><a href="#">Coimbatore, India</a></li><li><a href="#">Book a Call</a></li></ul></div>
   </div>
   <div class="footer-bottom">
-    <p>© 2025 <span>NOW Studio</span>. All rights reserved.</p>
+    <p>© 2025 <span>VISION GLOBAL Studio</span>. All rights reserved.</p>
     <p>Privacy Policy · Terms of Service</p>
   </div>
 </footer>
